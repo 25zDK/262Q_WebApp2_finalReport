@@ -168,7 +168,9 @@ th, td {
   pointer-events: none; /* キャンバスの下にあるボタン等をクリックできるようにする */
 }
 
-/* --- 軌跡トグルスイッチのスタイル --- */
+/* -------------------------------
+        残像スイッチのスタイル
+------------------------------- */
 .trail-toggle-wrapper {
   display: inline-flex;
   align-items: center;
@@ -192,7 +194,7 @@ th, td {
   height: 20px;
 }
 
-/* チェックボックス自体は隠す */
+/* チェックボックスを隠す */
 .switch input {
   opacity: 0;
   width: 0;
@@ -222,9 +224,9 @@ th, td {
   border-radius: 50%;
 }
 
-/* オン（チェックが入ったとき）の色：ワインレッドに馴染むアクセントカラーや深めの色に */
+/* オンのときの色 */
 input:checked + .slider {
-  background-color: #ac6e6e; /* あなたの選んだワインレッド系 */
+  background-color: #ac6e6e;
   box-shadow: 0 0 5px rgba(245, 182, 157, 0.3);
 }
 
