@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="style.css" rel="stylesheet">
+    <title>湊葉さんのポートフォリオ</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  </head>
+  <body>
+    
+    <header class="navbar">
+      <div class="navbar-logo">湊葉-Minaha</div>
+      <nav class="navbar-menu">
+        <a href="#home">Home</a>
+        <a href="minaha378-official@example.com">Contact</a>
+        <div class="trail-toggle-wrapper">
+      <span class="toggle-label">Animation</span>
+      <label class="switch">
+        <input type="checkbox" id="trailCheck" checked onclick="toggleTrail()">
+        <span class="slider"></span>
+      </label>
+    </div>
+      </nav>
+    </header>
+
+    <section id="home">
+    <h1><img src="みなはのアイコン.png" alt="icon" class="inline-icon">湊葉-Minaha</h1>
+    <img width="960"  src="みなはのバナー1.png" alt="banner">
+    
+
+    <h2>About</h2>
+    <p>初めまして、湊葉です。"みなは"と読みます。</p>
+
+    <h3>Profile</h3>
+    <ul>
+      <li>name 湊葉-Minaha</li>
+      <li>from Tokyo</li>
+      <li>since 17.02.2000</li>
+    </ul>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>Adobe Illustrator (ロゴ・バナー・ベクターイラスト)</li>
+      <li>HTML5 / CSS3 (レスポンシブデザイン)</li>
+      <li>JavaScript / p5.js (Generative Art)</li>
+      <li>Linux / VirtualMachine (Docker)</li>
+    </ul> 
+
+    <section id="pr">
+    <h3>My PR</h3>
+     
+    <table>
+      <tr>
+        <th>うまい棒を割る</th>
+        <td>手のひらを使ってうまい棒を綺麗に4等分することができます</td>
+      </tr>
+      <tr>
+        <th>乗り換えがスムーズ</th>
+        <td>駅構造を知り尽くしているので迷いません、特に渋谷</td>
+      </tr>
+      <tr>
+        <th>中華鍋を振れる</th>
+        <td>ラーメン店でのバイト経験あり、ワンオペもできます</td>   
+    </table>
+
+    <section id="contact">
+    <h3>Contact</h3>
+    <p>別のサイトにジャンプします。</p>
+    <ul>
+      <li><a class="hover-text" href="https://youtube.com/@minaha-official">YouTube</a></li>
+      <li><a class="hover-text" href="https://twitter.com/378sann">Twitter</a></li>
+      <li><a class="hover-text" href="https://github.com/378sann">GitHub</a></li>
+    </ul>
+
+    <section id="history">
+    <h3>History</h3>
+    <p>経歴</p>
+    <table>
+      <tr>
+        <th>2018</th>
+        <td>自由が丘芸術高等学院 卒業</td>
+      </tr>
+      <tr>
+        <th>2022</th>
+        <td>関東芸術大学 卒業</td>
+      </tr>
+      <tr>
+        <th>2024</th>
+        <td>卒業後務めていた会社から独立</td>
+      </tr>
+    </table>
+
+    <section id="interactive">
+      <h3>JavaScript Effect</h3>
+      <p>マウスカーソルを滑らかに追従するp5.jsを用いたジェネラティブアートを実装しています。</p>
+
+    <script src="move.js"></script>
+
+    <img width="960" src="みなはのバナー2.png">
+  </body>
+</html>

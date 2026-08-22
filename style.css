@@ -1,0 +1,234 @@
+/* --------------------
+        Scroll
+-------------------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* --------------------
+        Navbar
+-------------------- */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;        /* navberを両端に広げる */
+  align-items: center;        /* 上下の中央に揃える */
+  padding: 1rem 2rem;
+  background-color: var(--theme-color);        
+  color: #fff;
+  z-index: 9999;        /* 最も手前のレイヤーに配置 */
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar-menu {
+  display: flex;        /* メニュー項目を横並びにする */
+  list-style: none;        /* リストスタイルの削除 */
+  gap: 1.5rem;        /* 項目ごとの間隔を15/10文字分に設定 */
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.25s;        /* .25秒でカラーをトランジション */
+}
+
+.navbar-menu a:hover {
+  color: #333
+}
+
+
+
+/* --------------------
+        アイコン
+-------------------- */
+
+.inline-icon {
+  height: 1em;        /*文字と同じ高さに設定*/
+  width: auto;        /* 横幅を自動調整 */
+  vertical-align: middle;
+}
+
+/* --------------------
+        全体
+-------------------- */
+
+:root {
+  --theme-color: #7d2a38;        /* テーマカラーを宣言 */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 15;
+  padding: 15px;
+  color: #333;
+}
+
+/* --------------------
+        見出し
+-------------------- */
+
+h1, h2, h3 {
+  color: var(--theme-color);
+  border-bottom: dotted 0.1em var(--theme-color);        /* 見出しのアンダーラインを設定 */
+}
+
+h2, h3 {
+  color: var(--theme-color);
+  border-bottom: dotted 0.15em var(--theme-color);        /* 見出しのアンダーラインを上書き */
+}
+
+h3 {
+  color: var(--theme-color);
+  border-bottom: dotted 0.2em var(--theme-color);        /* 見出しのアンダーラインを上書き */
+}
+        
+
+/* --------------------
+        リンク
+-------------------- */
+
+a {
+  color: var(--theme-color);
+  text-decoration: none;
+}
+
+.hover-text {
+  color: var(--theme-color);
+  display: inline-block;
+  transition: color 0.25s ease;        /* .25秒でカラーをトランジション */
+}
+
+.hover-text:hover {
+  color: #e6e6e6;        /* ホバー時のカラーを指定 */
+}
+
+/* --------------------
+        リスト
+-------------------- */
+
+ul {
+  list-style: none;
+}
+li:before {
+  content: "○";        /*箇条書きlistのアイコンを設定*/
+  color: var(--theme-color);
+}
+
+/* --------------------
+          表
+-------------------- */
+
+table {
+  border-spacing: 0;
+  border-collapse: collapse;
+  border: solid 1px #f1f1f1;
+  min-width: 70%;
+}
+tr {
+  background-color: #f1f1f1;
+}
+tr:nth-child(2n) {
+  background-color: #fff;
+}
+th {
+  background: var(--theme-color);
+  color: #fff;
+}
+th, td {
+  border: solid 1px #fff;
+  padding: 0.5rem;
+}
+
+/* --------------------
+　　　カーソル追従
+-------------------- */
+
+#p5-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9998;       /* 一番奥に配置 */
+  pointer-events: none; /* キャンバスの下にあるボタン等をクリックできるようにする */
+}
+
+/* --- 軌跡トグルスイッチのスタイル --- */
+.trail-toggle-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 15px;
+  vertical-align: middle;
+}
+
+.toggle-label {
+  font-size: 0.85rem;
+  color: #fff; /* ヘッダーの文字色に合わせて調整してね */
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+}
+
+/* スイッチ本体（背景） */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 20px;
+}
+
+/* チェックボックス自体は隠す */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* スライドするバーの部分 */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: #ac6e6e;
+  transition: .3s;
+  border-radius: 20px;
+}
+
+/* 動く丸の部分 */
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 14px;
+  width: 14px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: .3s;
+  border-radius: 50%;
+}
+
+/* オン（チェックが入ったとき）の色：ワインレッドに馴染むアクセントカラーや深めの色に */
+input:checked + .slider {
+  background-color: #ac6e6e; /* あなたの選んだワインレッド系 */
+  box-shadow: 0 0 5px rgba(245, 182, 157, 0.3);
+}
+
+/* オンになったときに丸を右側に移動させる */
+input:checked + .slider:before {
+  transform: translateX(16px);
+}
